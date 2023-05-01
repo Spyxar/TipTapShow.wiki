@@ -1,0 +1,6 @@
+# Using Mod Menu & Cloth Config (recommended)
+For starters, you can go to the Mods menu from the title screen (or in-game from the pause menu). Click the button and you will find yourself inside the Mod Menu. From there, click the TipTapShow entry and go to the config (either by hovering over the icon and clicking, or by clicking the small square in the top right corner). You will then see all the config options that TipTapShow has to offer (want more options? Create an [issue](https://github.com/Spyxar/TipTapShow/issues/)!). To learn more about what each option does, you can hover over the setting.
+
+# By hand (not so recommended)
+If you for some reason really do not want to use Mod Menu and/or Cloth Config, you can also edit the config options by hand, **be aware that you can easily mess up the values and the mod might not work as intended anymore.**
+To access the config file, head over to your .minecraft folder (usually this is located in AppData/Roaming), then go to config and you will be presented with a file called tiptapshow.toml. Opening this file will show you all the config options that the mod has to offer.
